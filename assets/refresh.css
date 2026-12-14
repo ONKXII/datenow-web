@@ -1,0 +1,904 @@
+/* December 2026 refresh. Device slots follow the approved frame resources. */
+:root {
+  --paper: #fff;
+  --ink: #17191e;
+  --muted: #686870;
+  --wine: #86233e;
+  --line: #e7e7e9;
+  scroll-behavior: auto;
+}
+body {
+  overflow-x: clip;
+  background: #fff;
+}
+.site-header {
+  height: 104px;
+  max-width: 1440px;
+}
+.main-nav {
+  gap: 28px;
+}
+.language-link {
+  font-size: 12px;
+  border-left: 1px solid var(--line);
+  padding-left: 24px;
+  margin-left: 5px;
+}
+.nav-action {
+  margin-left: 0;
+  border-color: #dddde1;
+}
+.hero {
+  min-height: 760px;
+  padding: 42px 0 70px;
+  gap: 28px;
+  grid-template-columns: 1.02fr 1fr;
+}
+h1 {
+  font-size: clamp(52px, 5.65vw, 81px);
+  line-height: 1.06;
+  letter-spacing: -0.067em;
+}
+.hero-intro {
+  max-width: 440px;
+  line-height: 1.85;
+}
+.hero-actions {
+  gap: 25px;
+}
+.button {
+  border-radius: 18px;
+  transition: none;
+}
+.button:hover {
+  transform: none;
+  background: #681a30;
+}
+.text-link {
+  line-height: 1.5;
+}
+.eyebrow {
+  font-size: 10px;
+  letter-spacing: 0.13em;
+}
+.hero-art {
+  height: 620px;
+  overflow: visible;
+}
+.hero-art::before {
+  inset: 4% -3% 3% 0;
+  width: auto;
+  height: auto;
+  background: #f3f3f5;
+  border-radius: 32px;
+  transform: none;
+}
+.hero-orbit {
+  border-color: #dcdcde;
+  left: 12%;
+  width: 75%;
+  height: 68%;
+  top: 15%;
+  transform: rotate(-15deg);
+}
+.phone {
+  position: relative;
+  aspect-ratio: 1470/3000;
+  isolation: isolate;
+  filter: drop-shadow(0 22px 20px #17121d24);
+}
+.phone-screen {
+  position: absolute;
+  max-width: none;
+  left: 5.10204%;
+  top: 2.2%;
+  width: 89.79592%;
+  height: 95.6%;
+  border-radius: 13.636%/6.276%;
+  object-fit: fill;
+  z-index: 0;
+  background: #fff;
+}
+.phone-frame {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  pointer-events: none;
+  max-width: none;
+}
+.phone.duo {
+  aspect-ratio: 1574/2194;
+}
+.duo .phone-screen {
+  left: 5.59085%;
+  top: 3.64631%;
+  width: 88.8183%;
+  height: 92.70738%;
+  border-radius: 8.584%/5.9%;
+}
+.hero-iphone {
+  position: absolute;
+  width: 252px;
+  left: 1%;
+  top: 8px;
+  transform: rotate(-6deg);
+  z-index: 2;
+}
+.hero-duo {
+  position: absolute;
+  width: 267px;
+  right: -4%;
+  top: 177px;
+  transform: rotate(8deg);
+  z-index: 1;
+}
+.device-label {
+  position: absolute;
+  font-size: 9px;
+  letter-spacing: 0.035em;
+  color: #62616a;
+}
+.label-iphone {
+  left: 17%;
+  bottom: 54px;
+}
+.label-duo {
+  right: 9%;
+  bottom: 37px;
+}
+.promise {
+  padding: 26px 0;
+  border-block: 1px solid var(--line);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+.promise p {
+  font-size: 12px;
+  line-height: 1.6;
+  margin: 0;
+}
+.promise span {
+  color: var(--wine);
+  font-size: 22px;
+}
+.how {
+  border-top: 0;
+  padding: 106px 0;
+  gap: 90px;
+  grid-template-columns: 1fr 1.3fr;
+}
+.section-heading h2 span {
+  color: var(--wine);
+}
+.section-heading .section-intro {
+  max-width: 320px;
+}
+.steps article {
+  display: flex;
+  gap: 26px;
+  padding-bottom: 27px;
+  margin-bottom: 27px;
+}
+.step-number {
+  font-size: 12px;
+  color: var(--wine);
+  padding-top: 5px;
+  flex-shrink: 0;
+}
+.steps article:last-child {
+  border: 0;
+  margin: 0;
+  padding-bottom: 0;
+}
+.steps h3 {
+  font-size: 18px;
+}
+.inside {
+  background: #101114;
+  color: #fff;
+  padding: 80px 0 58px;
+}
+.inside .eyebrow {
+  color: #d28da0;
+}
+.inside .section-intro {
+  color: #b8b8c0;
+}
+.gallery-heading {
+  align-items: end;
+  margin-bottom: 38px;
+}
+.gallery-heading h2 {
+  font-size: clamp(36px, 4vw, 54px);
+}
+.gallery-tools {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 25px;
+}
+.device-switch {
+  display: flex;
+  gap: 5px;
+  border: 1px solid #44444a;
+  padding: 5px;
+  border-radius: 30px;
+  background: #1b1c20;
+}
+.device-switch button {
+  border: 0;
+  border-radius: 24px;
+  min-width: 92px;
+  padding: 11px 19px;
+  background: transparent;
+  color: #c9c8d0;
+  font-size: 12px;
+}
+.device-switch [aria-pressed='true'] {
+  background: #fff;
+  color: #19191d;
+}
+.gallery-arrow {
+  color: #fff;
+  border-color: #515158;
+  transition: none;
+}
+.gallery-arrow:hover {
+  background: #323239;
+}
+.gallery-arrow:disabled {
+  opacity: 0.3;
+}
+.gallery {
+  align-items: stretch;
+  padding-bottom: 28px;
+  scrollbar-color: #68646f #1e1f24;
+  gap: 22px;
+}
+.screen-card {
+  background: #1e1f24;
+  border: 1px solid #35363d;
+  flex-basis: 330px;
+  padding: 25px 24px 32px;
+  border-radius: 24px;
+  overflow: visible;
+}
+.screen-card figcaption {
+  min-height: 150px;
+  position: relative;
+  padding-top: 28px;
+}
+.card-number {
+  position: absolute;
+  top: 0;
+  color: #b3a3aa;
+  font-size: 10px;
+  letter-spacing: 0.08em;
+}
+.screen-card h3 {
+  font-size: 19px;
+  line-height: 1.22;
+  letter-spacing: -0.04em;
+  max-width: 250px;
+  margin-bottom: 10px;
+}
+.screen-card figcaption p {
+  font-size: 11px;
+  line-height: 1.7;
+  color: #c0bfc7;
+  max-width: 250px;
+}
+.screen-open {
+  border: 0;
+  padding: 0;
+  width: 100%;
+  background: none;
+  display: block;
+  text-align: inherit;
+  border-radius: 30px;
+  color: inherit;
+}
+.screen-open .phone {
+  width: 100%;
+}
+.gallery[data-device='duo'] .screen-card {
+  flex-basis: 364px;
+}
+.gallery-note {
+  color: #aaa7b0;
+  font-size: 10px;
+  line-height: 1.8;
+}
+.screen-open:hover .phone {
+  filter: drop-shadow(0 22px 20px #0006);
+}
+.chat-section {
+  margin-top: 100px;
+  padding: 66px 75px 0;
+  gap: 70px;
+  grid-template-columns: 1fr 1fr;
+  background: #f5f5f7;
+  color: var(--ink);
+  border: 1px solid #ebebee;
+}
+.chat-art {
+  height: 580px;
+}
+.chat-art::before {
+  border-color: #dddddf;
+  left: -40px;
+  width: 420px;
+  height: 420px;
+}
+.chat-iphone {
+  width: 280px;
+  margin: 0 auto;
+  transform: rotate(-5deg);
+}
+.chat-copy {
+  padding-top: 37px;
+}
+.chat-copy .eyebrow {
+  color: var(--wine);
+}
+.chat-copy h2 span {
+  color: var(--wine);
+}
+.chat-copy p {
+  color: var(--muted);
+}
+.chat-copy .chat-detail {
+  color: #6d6a72;
+  font-size: 12px;
+}
+.chat-copy h2 {
+  font-size: clamp(39px, 4.15vw, 58px);
+}
+.duo-section {
+  padding: 112px 0 55px;
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 60px;
+  align-items: center;
+}
+.duo-copy .section-intro {
+  max-width: 390px;
+}
+.duo-copy .text-link {
+  color: var(--wine);
+  margin-top: 18px;
+}
+.duo-art {
+  height: 470px;
+  position: relative;
+  background: #f3f3f5;
+  border-radius: 28px;
+}
+.duo-chat {
+  position: absolute;
+  width: 252px;
+  right: 2%;
+  top: 43px;
+  transform: rotate(7deg);
+}
+.duo-feed {
+  position: absolute;
+  width: 252px;
+  left: 0;
+  top: 65px;
+  transform: rotate(-7deg);
+}
+.faq-section {
+  padding-top: 85px;
+}
+.contact-section {
+  padding-top: 25px;
+}
+.contact-email {
+  font-size: clamp(17px, 2.1vw, 26px);
+}
+.screen-dialog {
+  border: 1px solid #414149;
+  max-width: 100%;
+  max-height: 100%;
+  width: 100%;
+  height: 100%;
+  inset: 0;
+  margin: 0;
+  background: transparent;
+  color: #fff;
+  padding: 20px 26px;
+  overflow: auto;
+}
+.screen-dialog::backdrop {
+  background: #101114f2;
+}
+.screen-dialog[open] {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.dialog-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  width: min(1100px, 100%);
+  flex-shrink: 0;
+}
+.dialog-toolbar p {
+  font-size: 12px;
+  line-height: 1.8;
+  margin: 0;
+  max-width: 680px;
+}
+.dialog-close {
+  border: 1px solid #666;
+  background: #25252b;
+  color: #fff;
+  border-radius: 50%;
+  font-size: 30px;
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+}
+.dialog-content {
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  flex: 1;
+  width: 100%;
+}
+.dialog-content .phone {
+  height: min(76dvh, 900px);
+  width: auto;
+  flex-shrink: 0;
+  pointer-events: auto;
+}
+.dialog-hint {
+  font-size: 10px;
+  color: #c4c2c9;
+  margin: 5px 0 0;
+  line-height: 1.7;
+}
+.screen-dialog :focus-visible {
+  outline-color: #fff;
+}
+@media (min-width: 1440px) {
+  .hero-art {
+    max-width: 590px;
+  }
+  .hero-duo {
+    right: 1%;
+  }
+  .hero-iphone {
+    left: 5%;
+  }
+}
+@media (max-width: 1150px) {
+  .hero {
+    min-height: 670px;
+    gap: 24px;
+  }
+  .hero-art {
+    height: 540px;
+  }
+  .hero-iphone {
+    width: 218px;
+    left: 0;
+  }
+  .hero-duo {
+    width: 225px;
+    right: -3%;
+    top: 164px;
+  }
+  .label-iphone {
+    bottom: 48px;
+    left: 10%;
+  }
+  .label-duo {
+    bottom: 34px;
+    right: 7%;
+  }
+  .hero-actions {
+    gap: 18px;
+  }
+  .hero .button {
+    gap: 18px;
+    padding-inline: 20px;
+    font-size: 12px;
+  }
+  .hero .text-link {
+    font-size: 12px;
+  }
+  .how {
+    gap: 50px;
+  }
+  .chat-section {
+    padding: 50px 45px 0;
+    gap: 35px;
+  }
+  .chat-iphone {
+    width: 255px;
+  }
+  .chat-art {
+    height: 530px;
+  }
+  .duo-section {
+    gap: 30px;
+  }
+  .duo-art {
+    height: 410px;
+  }
+  .duo-feed,
+  .duo-chat {
+    width: 215px;
+  }
+  .promise p {
+    font-size: 10px;
+  }
+}
+@media (max-width: 800px) {
+  .site-header {
+    height: 84px;
+    gap: 20px;
+  }
+  .main-nav {
+    gap: 18px;
+  }
+  .language-link {
+    margin-left: 0;
+    padding-left: 16px;
+  }
+  .hero {
+    padding-top: 30px;
+    gap: 40px;
+    min-height: auto;
+  }
+  .hero-copy {
+    text-align: center;
+  }
+  .hero .eyebrow {
+    font-size: 9px;
+  }
+  .hero-intro {
+    max-width: 430px;
+  }
+  .hero-art {
+    width: 470px;
+    height: 565px;
+  }
+  .hero-iphone {
+    width: 234px;
+    left: 1%;
+    top: 0;
+  }
+  .hero-duo {
+    width: 247px;
+    right: 2%;
+    top: 159px;
+  }
+  .label-iphone {
+    bottom: 43px;
+    left: 11%;
+  }
+  .label-duo {
+    bottom: 44px;
+    right: 5%;
+  }
+  .hero-art::before {
+    inset: 4% -2% 2% 0;
+  }
+  .promise {
+    gap: 12px;
+    padding-block: 22px;
+  }
+  .promise p {
+    font-size: 9px;
+    text-align: center;
+  }
+  .promise span {
+    font-size: 18px;
+  }
+  .how {
+    padding-block: 64px;
+    display: block;
+  }
+  .section-heading .section-intro {
+    max-width: 430px;
+  }
+  .steps article {
+    gap: 18px;
+  }
+  .section-heading {
+    margin-bottom: 36px;
+  }
+  .gallery-heading {
+    gap: 30px;
+    display: block;
+  }
+  .gallery-heading h2 {
+    font-size: 36px;
+  }
+  .gallery-tools {
+    align-items: flex-start;
+    margin-top: 25px;
+    flex-direction: row;
+    justify-content: space-between;
+  }
+  .gallery-controls {
+    display: flex;
+  }
+  .gallery-arrow {
+    width: 42px;
+    height: 42px;
+  }
+  .gallery .screen-card {
+    flex-basis: min(320px, 81vw);
+  }
+  .gallery[data-device='duo'] .screen-card {
+    flex-basis: min(350px, 86vw);
+  }
+  .screen-card figcaption {
+    min-height: 145px;
+  }
+  .inside {
+    padding-top: 55px;
+  }
+  .chat-section {
+    margin-top: 60px;
+    display: flex;
+    padding: 40px 28px 0;
+    gap: 0;
+  }
+  .chat-copy {
+    padding: 0 0 25px;
+  }
+  .chat-art {
+    width: 100%;
+    height: 515px;
+  }
+  .chat-iphone {
+    width: 265px;
+  }
+  .chat-copy h2 {
+    font-size: 44px;
+  }
+  .duo-section {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    padding: 64px 0 35px;
+    align-items: stretch;
+  }
+  .duo-art {
+    height: 450px;
+    max-width: 470px;
+    width: 100%;
+    margin: auto;
+  }
+  .duo-feed,
+  .duo-chat {
+    width: 240px;
+  }
+  .duo-feed {
+    left: 1%;
+    top: 68px;
+  }
+  .duo-chat {
+    right: 1%;
+    top: 42px;
+  }
+  .faq-section {
+    padding-top: 46px;
+  }
+  .dialog-toolbar p {
+    font-size: 11px;
+  }
+  .screen-dialog {
+    padding: 16px;
+  }
+  .dialog-content {
+    padding: 18px 0;
+  }
+  .dialog-content .phone.duo {
+    height: auto;
+    width: min(85vw, 480px);
+  }
+  .dialog-content .phone.iphone {
+    height: min(73dvh, 810px);
+  }
+}
+@media (max-width: 440px) {
+  .main-nav a[href='#how-it-works'] {
+    display: none;
+  }
+  .main-nav a {
+    font-size: 10px;
+  }
+  .main-nav {
+    gap: 14px;
+  }
+  .site-header {
+    gap: 13px;
+  }
+  .logo img {
+    width: 136px;
+  }
+  .language-link {
+    padding-left: 12px;
+    font-size: 11px;
+  }
+  .hero .text-link {
+    white-space: nowrap;
+    font-size: 11px;
+    gap: 9px;
+  }
+  .hero-actions {
+    gap: 15px;
+  }
+  .hero h1 {
+    font-size: clamp(40px, 10.8vw, 49px);
+  }
+  .hero-intro {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+  .hero-art {
+    height: 475px;
+    width: 390px;
+  }
+  .hero-iphone {
+    width: 199px;
+    left: 0;
+  }
+  .hero-duo {
+    width: 207px;
+    top: 145px;
+    right: 2%;
+  }
+  .label-iphone {
+    bottom: 31px;
+    left: 8%;
+    font-size: 8px;
+  }
+  .label-duo {
+    bottom: 24px;
+    right: 3%;
+    font-size: 8px;
+  }
+  .hero-art::before {
+    inset: 5% -1% 0;
+  }
+  .promise {
+    gap: 7px;
+  }
+  .promise span {
+    font-size: 14px;
+  }
+  .promise p {
+    font-size: 8px;
+  }
+  .gallery-arrow {
+    width: 40px;
+    height: 40px;
+  }
+  .screen-card {
+    padding-inline: 21px;
+  }
+  .chat-art {
+    height: 470px;
+  }
+  .chat-iphone {
+    width: 240px;
+  }
+  .duo-art {
+    height: 380px;
+  }
+  .duo-feed,
+  .duo-chat {
+    width: 205px;
+  }
+  .duo-feed {
+    left: 0;
+  }
+  .duo-chat {
+    right: 0;
+  }
+  .chat-copy h2 {
+    font-size: 38px;
+  }
+  .hero .button {
+    padding-inline: 17px;
+    font-size: 11px;
+    gap: 14px;
+    min-height: 52px;
+  }
+}
+
+@media (max-width: 360px) {
+  .main-nav a[href='#inside'] {
+    display: none;
+  }
+  .main-nav {
+    margin-left: auto;
+  }
+  .hero-actions {
+    flex-direction: column;
+    gap: 4px;
+  }
+  .hero .button {
+    min-width: 225px;
+    font-size: 12px;
+  }
+  .hero .text-link {
+    font-size: 12px;
+  }
+  .hero-art {
+    height: 425px;
+  }
+  .hero-iphone {
+    width: 175px;
+    left: 0;
+  }
+  .hero-duo {
+    width: 183px;
+    right: 2%;
+    top: 131px;
+  }
+  .label-iphone {
+    font-size: 7px;
+    bottom: 35px;
+  }
+  .label-duo {
+    font-size: 7px;
+    bottom: 25px;
+  }
+  .gallery-tools {
+    flex-wrap: wrap;
+    gap: 18px;
+  }
+  .gallery-controls {
+    margin-left: auto;
+  }
+  .gallery .screen-card {
+    flex-basis: 85vw;
+  }
+  .duo-feed,
+  .duo-chat {
+    width: 175px;
+  }
+  .duo-art {
+    height: 350px;
+  }
+  .chat-iphone {
+    width: 220px;
+  }
+  .chat-art {
+    height: 440px;
+  }
+  .contact-email {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 800px) {
+  .section-heading h2 br,
+  .faq-section h2 br {
+    display: revert;
+  }
+}
+@media (max-width: 360px) {
+  .chat-copy h2 {
+    font-size: 34px;
+  }
+  .faq-section h2 {
+    font-size: 30px;
+  }
+}
